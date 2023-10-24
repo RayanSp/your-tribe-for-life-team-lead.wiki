@@ -22,6 +22,11 @@ Vandaag hebben wij issues ingeschoten op de website die de eerstejaars maken voo
 
 ## 06-10-2023
 
+Vandaag hebben we weer naar de code&design review gedaan, maar dit keer hebben we gekeken naar 'clean code'. Is de code leesbaar? Goed verzorgd? Gemakkelijk uitbreidbaar voor anderen? Op basis van deze vragen heb ik de eerstejaars geholpen, verder heb ik ook gewoon weer issues ingeschoten op code. 
+
+ - https://github.com/wingsvn/the-client-website/issues/2
 
 
 ## 20-10-2023 
+
+De eerste jaars zijn bezig geweest met een WCAG-audit, ze hebben een website getest op basis van accessibility. Vandaag was het de bedoeling dat zij hun audit gingen presenteren, ik ben bij een groepje eerstejaars gaan zitten om te kijken hoe dit ging. Na hun korte presentaties heb ik een aantal vragen gesteld, over dingen die bijvoorbeeld niet duidelijk waren tijdens de presentatie of dingen die helemaal niet ter sprake kwamen. 
