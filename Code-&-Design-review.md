@@ -15,7 +15,10 @@ Vandaag hebben wij de retrospect van de eerstejaars bijgewoond. Hier hebben wij 
 
 ## 29-09-2023
 
+Vandaag hebben wij issues ingeschoten op de website die de eerstejaars maken voor hun opdrachtgever. Het groepje dat ik heb geholpen, waren bezig voor OBA. Zoals elke vrijdag deden we weer een code&design review, ik heb dus issues ingeschoten op de html en de schetsen.
 
+ -  https://github.com/Annevd/the-client-website/issues/4
+ -  https://github.com/yujing-student/the-client-website/issues/2#event-10512502130
 
 ## 06-10-2023
 
