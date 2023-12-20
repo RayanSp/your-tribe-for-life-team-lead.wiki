@@ -30,3 +30,22 @@ Vandaag hebben we weer naar de code&design review gedaan, maar dit keer hebben w
 ## 20-10-2023 
 
 De eerste jaars zijn bezig geweest met een WCAG-audit, ze hebben een website getest op basis van accessibility. Vandaag was het de bedoeling dat zij hun audit gingen presenteren, ik ben bij een groepje eerstejaars gaan zitten om te kijken hoe dit ging. Na hun korte presentaties heb ik een aantal vragen gesteld, over dingen die bijvoorbeeld niet duidelijk waren tijdens de presentatie of dingen die helemaal niet ter sprake kwamen. 
+
+## 24-11-2023
+
+Vandaag heb ik wat feedback gegeven aan Jesse, hij was bezig met een opdracht waarbij hij custom properties moest gebruiken. Ik ging bij hem zitten en vroeg of ik zijn code mocht bekijken. Ik zag dat hij voor bepaalde styling helemaal apart een custom propertie had aangemaakt, terwijl hij hier maar 1x gebruik van heeft gemaakt. Ik vertelde hem dat het dan niet nodig was om hiervoor een custom propertie te maken. 
+
+Ik heb hier geen issue voor ingeschoten. 
+
+## 8-12-2023
+
+De eerste jaars hebben vandaag aan ons gepresenteerd wat zij hebben gemaakt, het was de bedoeling dat zij wat leuks moesten maken met javascript. Buiten het geven van feedback vind ik het ook belangrijk dat je de eerste jaars complimenteert op hoe goed ze iets hebben gemaakt. Dat heb ik bij Daan en Jesse gedaan. Verder heb ik wel mondeling wat kleine feedback gegeven.  
+
+ - https://github.com/Daan645/JSprojecten/issues/1
+ - https://github.com/J3SS3HVA/fix-the-flow-interactive-website/issues/2
+
+## 15-12-2023
+
+Vandaag heb ik met de eerste jaars een gebruikerstest gedaan, hieruit kwam wat feedback en daarvoor heb ik een issue ingeschoten. 
+
+ - https://github.com/OniWithTheHoodie/fix-the-flow-interactive-website/issues/5
