@@ -49,3 +49,9 @@ De eerste jaars hebben vandaag aan ons gepresenteerd wat zij hebben gemaakt, het
 Vandaag heb ik met de eerste jaars een gebruikerstest gedaan, hieruit kwam wat feedback en daarvoor heb ik een issue ingeschoten. 
 
  - https://github.com/OniWithTheHoodie/fix-the-flow-interactive-website/issues/5
+
+## 12-01-2024 
+
+Vandaag heb ik Oni geholpen, Oni is mobile first begonnen bij het maken van een website voor zijn opdrachtgever. Ik heb zijn website bekeken en een issue ingeschoten op basis van een dropdown die hij wilt maken. Zie issue hieronder;
+
+ - https://github.com/OniWithTheHoodie/the-startup-responsive-interactieve-website/issues/1
