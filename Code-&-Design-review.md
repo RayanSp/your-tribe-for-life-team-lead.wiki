@@ -1,3 +1,5 @@
+# Sprint 13, 14 & 15
+
 ## 15-09-2023
 
 Met een team van 3 tweedejaars hebben we allemaal een groepje eerstejaars geholpen. Vandaag hebben wij gekeken naar de HTML van hun profile card en squad page. Ik heb bij een aantal eerstejaars wat issues ingeschoten op code. Verder heb ik bij sommige studenten aangegeven dat het misschien handig is om pretier te gebruiken, wat handig is voor overzicht tijdens het coderen.  
@@ -30,6 +32,8 @@ Vandaag hebben we weer naar de code&design review gedaan, maar dit keer hebben w
 ## 20-10-2023 
 
 De eerste jaars zijn bezig geweest met een WCAG-audit, ze hebben een website getest op basis van accessibility. Vandaag was het de bedoeling dat zij hun audit gingen presenteren, ik ben bij een groepje eerstejaars gaan zitten om te kijken hoe dit ging. Na hun korte presentaties heb ik een aantal vragen gesteld, over dingen die bijvoorbeeld niet duidelijk waren tijdens de presentatie of dingen die helemaal niet ter sprake kwamen. 
+
+# Sprint 16, 17 & 18
 
 ## 24-11-2023
 
