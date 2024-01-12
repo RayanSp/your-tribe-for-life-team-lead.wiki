@@ -59,3 +59,7 @@ Vandaag heb ik met de eerste jaars een gebruikerstest gedaan, hieruit kwam wat f
 Vandaag heb ik Oni geholpen, Oni is mobile first begonnen bij het maken van een website voor zijn opdrachtgever. Ik heb zijn website bekeken en een issue ingeschoten op basis van een dropdown die hij wilt maken. Zie issue hieronder;
 
  - https://github.com/OniWithTheHoodie/the-startup-responsive-interactieve-website/issues/1
+
+Vervolgens heb ik aan Oni gevraagd wat hij van mijn begeleiding/hulp vond. Hiervoor heeft hij een issue ingeschoten, die erg positief is.
+
+ - https://github.com/RayanSp/your-tribe-for-life-team-lead/issues/1
