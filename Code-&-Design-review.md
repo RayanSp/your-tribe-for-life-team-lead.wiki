@@ -63,3 +63,14 @@ Vandaag heb ik Oni geholpen, Oni is mobile first begonnen bij het maken van een 
 Vervolgens heb ik aan Oni gevraagd wat hij van mijn begeleiding/hulp vond. Hiervoor heeft hij een issue ingeschoten, die erg positief is.
 
  - https://github.com/RayanSp/your-tribe-for-life-team-lead/issues/1
+
+
+# Sprint 20
+
+## Vrijdag 24 mei
+
+De eerstejaars hebben tijdens het samenwerken gebruikt van branches en moesten aan het eind van de sprint een pull-request aanmaken. Het was aan mij, als tweedejaars, de taak om hun werk te reviewen en feedback te geven op basis van code en de kwaliteit van de pull-request. Mijn ervaring bij het schrijven van pull-requests heeft hier erg bij geholpen. Gezien dit ook 1 van hun eerste keren was is mijn feedback ook erg waardevol, dat merk ik ook in de reacties op mijn feedback. Hieronder een linkje naar de pull-requests waar ik feedback op heb gegeven:
+
+ - https://github.com/TomDeeterink1/pleasurable-ui-team-oba/pull/20#issuecomment-2129027394
+ - https://github.com/TomDeeterink1/pleasurable-ui-team-oba/pull/19
+ - https://github.com/OniWithTheHoodie/pleasurable-ui/pull/10#event-12921043218
